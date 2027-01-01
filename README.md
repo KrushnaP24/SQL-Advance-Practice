@@ -11,7 +11,7 @@ The main goal of this project is to improve my SQL problem-solving skills and pr
 
 🗂️ Dataset
 
-Dataset: Superstore Dataset
+Dataset: Superstore dataset
 
 The dataset contains information related to:
 
